@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /vulnapp/admin/
+Disallow: /vulnapp/includes/
+Disallow: /vulnapp/uploads/
+Disallow: /vulnapp/setup.sql
+Disallow: /vulnapp/backup/
+Disallow: /vulnapp/config/
+Disallow: /vulnapp/secret/
+# flag{ROBOTS_TXT_FOUND} - Sensitive directories disclosed!
